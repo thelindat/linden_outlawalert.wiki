@@ -1,4 +1,4 @@
-## ![esx_jewelrobbery](https://github.com/SpikE-Odets/esx_jewelrobbery) - server.lua
+## <a href='https://github.com/SpikE-Odets/esx_jewelrobbery'>esx_jewelrobbery</a> - server.lua
 Find `RegisterServerEvent('esx_JewelRobbery:policenotify')` and replace
 ```
 RegisterServerEvent('esx_JewelRobbery:policenotify')
@@ -11,7 +11,7 @@ end)
 
 
 
-## ![erp_selltonpc](https://github.com/FlawwsX/erp-selltonpc) - client.lua
+## <a href='https://github.com/FlawwsX/erp-selltonpc'>erp_selltonpc</a> - client.lua
 Find
 ```
 local playerCoords = GetEntityCoords(PlayerPedId())
@@ -27,5 +27,5 @@ local playerCoords = GetEntityCoords(PlayerPedId())
 local street = exports['linden_outlawalert']:getStreetandZone(playerCoords)
 local data = {displayCode = '420', description = 'Drug sale in progress', isImportant = 1, recipientList = {'police'}, length = '4000'}
 local dispatchData = {dispatchData = data, caller = 'Local', street = street, coords = playerCoords)}
-TriggerEvent('wf-alerts:svNotify', dispatchData)
+TriggerServerEvent('wf-alerts:svNotify', dispatchData)
 ```
