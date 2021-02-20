@@ -11,8 +11,7 @@ TriggerServerEvent('np_selltonpc:saleInProgress', streetName)
 Replace with
 ```
 local playerCoords = GetEntityCoords(PlayerPedId())
-local street = exports['linden_outlawalert']:getStreetandZone(playerCoords)
 local data = {displayCode = '420', description = 'Drug sale in progress', isImportant = 1, recipientList = {'police'}, length = '4000'}
-local dispatchData = {dispatchData = data, caller = 'Local', street = street, coords = playerCoords)}
+local dispatchData = {dispatchData = data, caller = 'Local', coords = playerCoords)}
 TriggerServerEvent('wf-alerts:svNotify', dispatchData)
 ```
